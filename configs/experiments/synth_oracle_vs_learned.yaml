@@ -1,0 +1,9 @@
+name: synth_oracle_vs_learned
+env: synthetic_mixed_dim
+density_estimators: [oracle, uniform, kde, gp_sparse, rl_estimator]
+controller: greedy
+rate_family: static_multimodal
+num_seeds: 20
+num_agents: 3
+t_end: 50.0
+output_dir: results

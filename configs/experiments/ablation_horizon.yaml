@@ -1,0 +1,8 @@
+name: ablation_horizon
+env: synthetic_mixed_dim
+episode_lengths: [50, 100, 200, 500]
+lambda_cov_values: [0.0, 0.05, 0.1, 0.5, 1.0]
+lambda_smooth_values: [0.0, 0.01, 0.05, 0.1]
+rate_family: static_multimodal
+num_seeds: 10
+output_dir: results

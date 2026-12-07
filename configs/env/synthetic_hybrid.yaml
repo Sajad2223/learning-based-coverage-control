@@ -1,0 +1,22 @@
+type: hybrid
+name: synthetic_hybrid
+regions:
+  - type: concave_polygon
+    vertices: [[0,0],[10,0],[10,10],[0,10]]
+    holes:
+      - [[3,3],[7,3],[7,7],[3,7]]
+graph_nodes:
+  - [1.5, 1.5]
+  - [8.5, 1.5]
+  - [8.5, 8.5]
+  - [1.5, 8.5]
+graph_edges:
+  - [0, 1]
+  - [1, 2]
+  - [2, 3]
+  - [3, 0]
+access_points:
+  - region_idx: 0
+    node_idx: 0
+    point: [1.5, 1.5]
+grid_resolution: 0.25

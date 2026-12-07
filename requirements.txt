@@ -1,0 +1,46 @@
+# Core numerical
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.3
+
+# Geometry
+networkx>=3.2
+shapely>=2.0
+
+# Visualization
+matplotlib>=3.8
+seaborn>=0.13
+
+# Configuration and data
+pyyaml>=6.0
+pydantic>=2.5
+pandas>=2.1
+
+# Machine learning
+torch>=2.1
+gpytorch>=1.11
+
+# Reinforcement learning
+gymnasium>=0.29
+stable-baselines3>=2.2
+
+# Optimization (optional solvers)
+casadi>=3.6
+cvxpy>=1.4
+qpsolvers>=4.1
+
+# Utilities
+tqdm>=4.66
+joblib>=1.3
+ruptures>=1.1
+
+# Development
+pytest>=7.4
+pytest-cov>=4.1
+hypothesis>=6.88
+black>=23.11
+ruff>=0.1
+mypy>=1.7
+types-PyYAML
+types-tqdm
+pandas-stubs

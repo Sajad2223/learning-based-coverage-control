@@ -1,0 +1,5 @@
+type: greedy
+dt: 0.1
+max_steps: 500
+convergence_tol: 1.0e-4
+grid_resolution: 0.25

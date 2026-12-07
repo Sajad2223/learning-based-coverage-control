@@ -1,0 +1,14 @@
+type: greenhouse_3d_tiered
+name: greenhouse_3d_tiered
+width_meters: 20.0
+depth_meters: 10.0
+num_tiers: 3
+tier_height_meters: 2.0
+shaft_locations:
+  - [2.0, 5.0]
+  - [18.0, 5.0]
+shaft_radius_meters: 0.5
+num_rows_per_tier: 8
+row_spacing_meters: 1.0
+row_length_meters: 18.0
+grid_resolution: 0.5

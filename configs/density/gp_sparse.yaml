@@ -1,0 +1,13 @@
+type: gp_sparse
+kernel: matern52
+num_inducing: 100
+inducing_init: kmeans
+learning_rate: 0.01
+num_epochs: 200
+batch_size: 256
+update_every_n_events: 500
+update_every_dt: null
+ucb_beta: 1.0
+rate_clip_min: 1.0e-6
+time_bins: 20
+jitter: 1.0e-4

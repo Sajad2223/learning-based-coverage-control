@@ -1,0 +1,2 @@
+type: oracle
+# Oracle has access to the true rate function; only valid for synthetic data.

@@ -1,0 +1,7 @@
+type: mpc
+dt: 0.1
+horizon: 10
+max_steps: 500
+grid_resolution: 0.25
+solver: ipopt
+warm_start: true

@@ -1,0 +1,9 @@
+name: synth_gp_vs_rl
+env: synthetic_mixed_dim
+density_estimators: [gp_sparse, rl_estimator]
+rate_families: [static_multimodal, drifting_multimodal, regime_switching]
+num_seeds: 20
+num_train_events: [100, 500, 1000, 5000, 10000]
+t_start: 0.0
+t_end: 100.0
+output_dir: results

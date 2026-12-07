@@ -1,0 +1,8 @@
+name: greenhouse_validation
+env: greenhouse_2d
+density_estimators: [gp_sparse, rl_estimator]
+split: sequential
+controller: greedy
+num_agents: 3
+num_seeds: 5
+output_dir: results

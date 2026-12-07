@@ -1,0 +1,13 @@
+type: greenhouse_2d
+name: greenhouse_2d
+width_meters: 20.0
+height_meters: 10.0
+num_rows: 8
+row_spacing_meters: 1.0
+aisle_width_meters: 1.5
+row_length_meters: 18.0
+row_start_x_meters: 1.0
+equipment_stations:
+  - [0.5, 5.0]
+  - [19.5, 5.0]
+grid_resolution: 0.25

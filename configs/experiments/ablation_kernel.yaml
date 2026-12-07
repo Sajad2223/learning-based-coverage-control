@@ -1,0 +1,8 @@
+name: ablation_kernel
+env: synthetic_mixed_dim
+kernels: [matern52, matern32, rbf]
+embeddings: [geodesic, euclidean]
+rate_family: static_multimodal
+num_seeds: 20
+num_train_events: 5000
+output_dir: results
